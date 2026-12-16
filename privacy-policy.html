@@ -1,0 +1,439 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#121828">
+    <title>Privacy Policy | DROP</title>
+
+    <style>
+        :root {
+            color-scheme: light dark;
+            --navy: #121828;
+            --lime: #D8F568;
+            --background: #F5F6F8;
+            --surface: #FFFFFF;
+            --text: #121828;
+            --muted: #667085;
+            --border: #E4E7EC;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --background: #0C101B;
+                --surface: #121828;
+                --text: #F5F6F8;
+                --muted: #A5ADBD;
+                --border: #293247;
+            }
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--background);
+            color: var(--text);
+            font-family: -apple-system, BlinkMacSystemFont,
+                "Segoe UI", sans-serif;
+            line-height: 1.8;
+        }
+
+        header {
+            background: var(--navy);
+            color: white;
+            padding: 64px 24px;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: auto;
+        }
+
+        .logo {
+            color: var(--lime);
+            font-size: 44px;
+            font-weight: 900;
+            letter-spacing: -3px;
+        }
+
+        .tag {
+            display: inline-block;
+            background: var(--lime);
+            color: var(--navy);
+            font-size: 11px;
+            font-weight: 700;
+            padding: 5px 12px;
+            border-radius: 30px;
+            letter-spacing: 1px;
+        }
+
+        h1 {
+            font-size: clamp(32px, 6vw, 48px);
+            line-height: 1.2;
+            margin: 22px 0 12px;
+        }
+
+        header p {
+            color: #B9C1D0;
+            margin-bottom: 0;
+        }
+
+        main {
+            padding: 32px 20px;
+        }
+
+        article {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            padding: clamp(24px, 5vw, 48px);
+        }
+
+        section {
+            margin-bottom: 32px;
+        }
+
+        h2 {
+            font-size: 21px;
+            line-height: 1.4;
+        }
+
+        p, li {
+            font-size: 15px;
+        }
+
+        .updated {
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        .notice {
+            border-left: 4px solid var(--lime);
+            background: var(--background);
+            padding: 18px;
+            border-radius: 8px;
+            margin: 24px 0;
+        }
+
+        a {
+            color: inherit;
+            text-underline-offset: 4px;
+            overflow-wrap: anywhere;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: var(--muted);
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="container">
+        <div class="logo">drop.</div>
+        <span class="tag">PRIVACY &amp; SECURITY</span>
+        <h1>Privacy Policy</h1>
+        <p>DROP Reverse OTP Dev</p>
+    </div>
+</header>
+
+<main class="container">
+    <article>
+
+        <p class="updated">
+            Last updated: December 16, 2026
+        </p>
+
+        <div class="notice">
+            This policy applies to the DROP WhatsApp
+            phone verification development application.
+            It is intended for controlled testing and
+            does not constitute the privacy policy
+            of the complete DROP delivery platform.
+        </div>
+
+        <section>
+            <h2>1. Introduction</h2>
+
+            <p>
+                DROP Reverse OTP Dev is a development
+                application designed to explore secure
+                phone number verification through the
+                WhatsApp Business Platform.
+            </p>
+
+            <p>
+                This policy explains how the DROP
+                development team handles personal
+                information during this experiment.
+            </p>
+        </section>
+
+        <section>
+            <h2>2. Information We Process</h2>
+
+            <p>
+                During authorized testing, we may
+                process the following information:
+            </p>
+
+            <ul>
+                <li>WhatsApp phone numbers.</li>
+                <li>Verification or test messages.</li>
+                <li>WhatsApp message identifiers.</li>
+                <li>Message timestamps.</li>
+                <li>Verification status and results.</li>
+                <li>Technical and security-related information.</li>
+                <li>
+                    Business-scoped user identifiers,
+                    when provided by Meta.
+                </li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>3. How Verification Works</h2>
+
+            <p>
+                The verification system is designed
+                to allow a user to send a verification
+                message voluntarily to a designated
+                WhatsApp business number.
+            </p>
+
+            <p>
+                The message is delivered to our backend
+                through the official Meta WhatsApp
+                Cloud API. Our system checks the
+                authenticity of the webhook and,
+                where available, compares the sender's
+                phone number with the expected number.
+            </p>
+
+            <p>
+                A business-scoped user identifier alone
+                is not treated as proof of ownership
+                of a specific phone number.
+            </p>
+        </section>
+
+        <section>
+            <h2>4. Purpose of Data Processing</h2>
+
+            <p>Information is processed for:</p>
+
+            <ul>
+                <li>Testing phone ownership verification.</li>
+                <li>Preventing unauthorized verification.</li>
+                <li>Detecting security and technical issues.</li>
+                <li>Improving authentication reliability.</li>
+                <li>Preventing fraud and misuse.</li>
+            </ul>
+
+            <p>
+                Information collected through this
+                experiment is not intended for advertising,
+                marketing or sale to third parties.
+            </p>
+        </section>
+
+        <section>
+            <h2>5. Third-Party Services</h2>
+
+            <p>
+                This application uses the following
+                service providers:
+            </p>
+
+            <ul>
+                <li>
+                    <strong>Meta and WhatsApp:</strong>
+                    For WhatsApp messaging and webhook
+                    event delivery.
+                    <a href="https://www.whatsapp.com/legal/privacy-policy">
+                        WhatsApp Privacy Policy
+                    </a>
+                </li>
+
+                <li>
+                    <strong>Supabase:</strong>
+                    For backend infrastructure,
+                    secure request processing and
+                    technical logging.
+                    <a href="https://supabase.com/privacy">
+                        Supabase Privacy Policy
+                    </a>
+                </li>
+
+                <li>
+                    <strong>GitHub:</strong>
+                    For hosting this public policy page.
+                    <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">
+                        GitHub Privacy Statement
+                    </a>
+                </li>
+            </ul>
+
+            <p>
+                These providers may process information
+                according to their own privacy policies
+                and infrastructure arrangements,
+                including processing outside Oman.
+            </p>
+        </section>
+
+        <section>
+            <h2>6. Data Security</h2>
+
+            <p>
+                We use security measures appropriate
+                to the development environment,
+                including:
+            </p>
+
+            <ul>
+                <li>Encrypted HTTPS communication.</li>
+                <li>Webhook signature validation.</li>
+                <li>Server-side secret management.</li>
+                <li>Business account identification checks.</li>
+                <li>Restricted test configurations.</li>
+                <li>Limited diagnostic logging.</li>
+            </ul>
+
+            <p>
+                The current diagnostic webhook does
+                not update customer authentication
+                or customer profile records.
+            </p>
+
+            <p>
+                No electronic system can guarantee
+                absolute security.
+            </p>
+        </section>
+
+        <section>
+            <h2>7. Data Retention</h2>
+
+            <p>
+                We aim to retain personal information
+                only as necessary for authorized
+                testing, security, troubleshooting
+                and applicable legal obligations.
+            </p>
+
+            <p>
+                Infrastructure providers may retain
+                technical logs and message information
+                according to their configured retention
+                periods and applicable policies.
+            </p>
+        </section>
+
+        <section id="data-deletion">
+            <h2>8. Data Deletion and Privacy Requests</h2>
+
+            <p>
+                You may contact us to request access,
+                correction or deletion of personal
+                information associated with this
+                development application, subject to
+                applicable requirements.
+            </p>
+
+            <p>
+                To submit a deletion request, email:
+            </p>
+
+            <p>
+                <strong>
+                    <a href="mailto:arshadbekk@gmail.com">
+                        arshadbekk@gmail.com
+                    </a>
+                </strong>
+            </p>
+
+            <p>
+                Use the subject:
+                <strong>DROP Data Deletion Request</strong>.
+                Include sufficient information for us
+                to identify your test participation.
+            </p>
+
+            <p>
+                We may request additional information
+                to verify your identity before
+                processing the request. Do not send
+                passwords, OTP codes or access tokens.
+            </p>
+
+            <p>
+                Messages retained independently by
+                WhatsApp may need to be managed
+                through WhatsApp's own privacy controls.
+            </p>
+        </section>
+
+        <section>
+            <h2>9. Development and Testing</h2>
+
+            <p>
+                This application is intended for
+                authorized development and testing.
+                Participation is voluntary.
+            </p>
+
+            <p>
+                The application is not currently
+                intended to provide public customer
+                authentication services.
+            </p>
+        </section>
+
+        <section>
+            <h2>10. Changes to This Policy</h2>
+
+            <p>
+                We may update this policy as the
+                application develops. Changes will
+                be reflected on this page along
+                with the updated revision date.
+            </p>
+        </section>
+
+        <section>
+            <h2>11. Contact Us</h2>
+
+            <p>
+                For privacy-related questions,
+                concerns or requests, contact
+                the DROP development team.
+            </p>
+
+            <p>
+                Email:
+                <a href="mailto:arshadbekk@gmail.com">
+                    arshadbekk@gmail.com
+                </a>
+            </p>
+        </section>
+
+    </article>
+</main>
+
+<footer>
+    <strong>drop.</strong>
+    <p>DROP Reverse OTP Dev</p>
+    <p>&copy; 2026 DROP.</p>
+</footer>
+
+</body>
+</html>
